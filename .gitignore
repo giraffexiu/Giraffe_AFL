@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+
+# Personal or private project materials
+report/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Firmware inputs, extracted files, and experiment outputs
+firmware/
+datasets/
+extracted/
+runs/
+workspace/
+artifacts/
+logs/
+tmp/
+*.bin
+*.img
+*.elf
+*.log
+
+# Local third-party tool installations
+third_party/
+tools/local/
+
+# Ghidra local projects
+*.gpr
+*.rep/
+
+# IDE settings
+.idea/
+.vscode/
